@@ -1,28 +1,33 @@
 {
   "expo": {
-    "name": "crushers-mobile",
-    "slug": "crushers-mobile",
+    "name": "Crushers",
+    "slug": "crushers",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "crushersmobile",
-    "userInterfaceStyle": "automatic",
+    "scheme": "crushers",
+    "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/images/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#FF5722"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "golf.crushers.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Crushers uses your camera to scan QR codes at bays."
+      }
     },
     "android": {
+      "package": "golf.crushers.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#FF5722"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "permissions": ["CAMERA"]
     },
     "web": {
       "bundler": "metro",
@@ -30,7 +35,13 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router"
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Crushers to access your camera to scan QR codes at bays."
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true

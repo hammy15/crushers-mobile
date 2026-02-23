@@ -1,0 +1,22 @@
+export const Colors = {
+  accent: '#FF5722',
+  accentLight: '#FF8A65',
+  accentDark: '#E64A19',
+  orange: '#FF9800',
+  background: '#FAFAFA',
+  foreground: '#0F172A',
+  surface: '#FFFFFF',
+  surfaceHover: '#F1F5F9',
+  border: '#E2E8F0',
+  muted: '#64748B',
+  success: '#10B981',
+  warning: '#F59E0B',
+  danger: '#EF4444',
+  white: '#FFFFFF',
+  // Chart specific
+  chartGrid: '#E2E8F0',
+  chartAccent: '#FF5722',
+  chartSecondary: '#FFB74D',
+  chartPositive: '#10B981',
+  chartNegative: '#EF4444',
+};
